@@ -1,0 +1,30 @@
+﻿@model HospitalManagement_MVC_CodeFirstApproch.Models.Test
+
+@{
+    ViewBag.Title = "Test Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0">Test Details</h4>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">@Model.TestName</h5>
+                    <p class="card-text">
+                        <!-- Add other details of the test here -->
+                    </p>
+                </div>
+                <div class="card-footer text-center">
+                    @Html.ActionLink("Edit", "Edit", new { id = Model.TestId }, new { @class = "btn btn-warning btn-sm" })
+                    @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-secondary btn-sm ml-2" })
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+

@@ -1,0 +1,101 @@
+﻿@model PagedList.IPagedList<HospitalManagement_MVC_CodeFirstApproch.Models.Patient>
+@using PagedList.Mvc;
+
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h4 class="mb-3 text-primary fw-bold">Patients Details Information</h4>
+
+
+<div class="d-flex justify-content-between mb-3">
+    <div>
+        <a href="@Url.Action("Create","Patients")" class="btn btn-primary btn-sm">
+            <i class="fa fa-plus-circle me-1"></i> Add New Patient
+        </a>
+    </div>
+    @using (Html.BeginForm("Index", "Patients", FormMethod.Get))
+     {
+        <div class="mb-3 d-flex justify-content-end">
+            <input type="text" name="searchString" value="@ViewBag.CurrentFilter"
+                   class="form-control me-2" placeholder="Search Patient..." style="width:250px;" />
+            <button type="submit" class="btn btn-outline-primary">
+                <i class="fa fa-search me-1"></i> Search
+            </button>
+        </div>
+     }
+ 
+</div>
+
+<div>
+    @foreach (var patient in Model)
+     {
+        <div class="card mb-3 shadow-sm">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center">
+                    @if (!string.IsNullOrEmpty(patient.Picture))
+                    {
+                        <img src="@patient.Picture" width="80" height="80" class="rounded me-3" />
+                    }
+                    <div>
+                        <div><b>Patient:</b> @Html.DisplayFor(x => patient.PatientName)</div>
+                        <div><b>Age:</b> @Html.DisplayFor(x => patient.Age)</div>
+                        <div><b>Admission Date:</b> @Html.DisplayFor(x => patient.AdmissionDate)</div>
+                        <div><b>Is Critical:</b> @Html.DisplayFor(x => patient.IsCritical)</div>
+                    </div>
+                </div>
+                <div>
+                    <a href="@Url.Action("Edit", "Patients", new {id=patient.PatientId})" class="btn btn-success btn-sm me-1">
+                        <i class="fa fa-pencil me-1"></i> Edit
+                    </a>
+                    <a href="@Url.Action("Delete", "Patients", new {id=patient.PatientId})" class="btn btn-danger btn-sm">
+                        <i class="fa fa-trash me-1"></i> Delete
+                    </a>
+                </div>
+            </div>
+            <div class="card-body">
+                <table class="table table-bordered table-striped table-sm mb-0">
+                    <thead>
+                        <tr>
+                            <th>Test Id</th>
+                            <th>Test Name</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in patient.TestRecords)
+                         {
+                            <tr>
+                                <td>@Html.DisplayFor(x => item.Test.TestId)</td>
+                                <td>@Html.DisplayFor(x => item.Test.TestName)</td>
+                            </tr>
+                         }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+     }
+</div>
+
+<div class="text-center mt-3">
+    <div class="d-inline-flex align-items-center">
+        <span class="me-2 fw-bold">Page:</span>
+        @Html.PagedListPager(Model, page => Url.Action("Index", new { page, searchString = ViewBag.SearchString }),
+     new PagedListRenderOptions
+     {
+         DisplayLinkToFirstPage = PagedListDisplayMode.Never,
+         DisplayLinkToLastPage = PagedListDisplayMode.Never,
+         DisplayLinkToPreviousPage = PagedListDisplayMode.Always,
+         DisplayLinkToNextPage = PagedListDisplayMode.Always,
+         DisplayLinkToIndividualPages = true,
+         MaximumPageNumbersToDisplay = 5,
+         UlElementClasses = new[] { "pagination mb-0 justify-content-center" },
+         LiElementClasses = new[] { "page-item me-2" }
+
+     })
+
+    </div>
+</div>
+
+

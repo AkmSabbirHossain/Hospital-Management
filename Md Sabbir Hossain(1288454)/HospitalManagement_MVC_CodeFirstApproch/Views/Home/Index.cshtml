@@ -1,0 +1,49 @@
+﻿@{
+    ViewBag.Title = "Home";
+}
+
+<section class="hero bg-primary text-white text-center p-4">
+    <h1>Welcome to XYZ Hospital Ltd</h1>
+    <p>Efficiently manage patients, doctors, appointments & billing</p>
+    <a href="@Url.Action("About","Home")" class="btn btn-light mt-3">Learn More</a>
+</section>
+
+<section class="features py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-3">
+                <div class="card p-3">
+                    <i class="fa fa-user-injured fa-3x mb-2"></i>
+                    <h4>Patient Management</h4>
+                    <p>Register and track patients efficiently.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card p-3">
+                    <i class="fa fa-user-md fa-3x mb-2"></i>
+                    <h4>Doctor Management</h4>
+                    <p>Manage doctors, schedules & appointments.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card p-3">
+                    <i class="fa fa-file-invoice fa-3x mb-2"></i>
+                    <h4>Billing & Reports</h4>
+                    <p>Generate invoices and lab reports easily.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="quick-links py-5 bg-light">
+    <div class="container text-center">
+        <h3>Quick Access</h3>
+        <a class="btn btn-primary m-2" href="@Url.Action("Create","Patients")">Add Patient</a>
+        <a class="btn btn-success m-2" href="@Url.Action("Doctors","Home")">View Doctors</a>
+        <a class="btn btn-info m-2" href="@Url.Action("Index","Patients")">Patients Details</a>
+        <a class="btn btn-warning m-2" href="@Url.Action("Index","Tests")">Lab Tests</a>
+    </div>
+</section>
+
+

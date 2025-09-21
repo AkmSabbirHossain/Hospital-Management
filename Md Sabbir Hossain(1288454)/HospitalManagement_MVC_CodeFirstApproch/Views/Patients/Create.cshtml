@@ -1,0 +1,133 @@
+﻿@model HospitalManagement_MVC_CodeFirstApproch.Models.ViewModels.PatientVM
+@{
+    ViewBag.Title = "Create";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="col">
+    @using (Html.BeginForm("Create", "Patients", FormMethod.Post, new { enctype = "multipart/form-data", id = "patientForm" }))
+    {
+        @Html.AntiForgeryToken()
+        <div class="row">
+            <div class="col-6">
+             
+                <h3 class="display-4 text-primary fw-bold">Add New Patient</h3>
+                @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+                <div class="row mb-2">
+                    @Html.LabelFor(x => x.PatientName, new { @class = "col-form-label col-3" })
+                    <div class="col-7">
+                        @Html.TextBoxFor(x => x.PatientName, new { @class = "form-control" })
+                    </div>
+                    <div class="col-2">
+                        @Html.ValidationMessageFor(x => x.PatientName, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    @Html.LabelFor(x => x.AdmissionDate, new { @class = "col-form-label col-3" })
+                    <div class="col-7">
+                        @Html.TextBoxFor(x => x.AdmissionDate, new { @class = "form-control", type = "date" })
+                    </div>
+                    <div class="col-2">
+                        @Html.ValidationMessageFor(x => x.AdmissionDate, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    @Html.LabelFor(x => x.Age, new { @class = "col-form-label col-3" })
+                    <div class="col-7">
+                        @Html.TextBoxFor(x => x.Age, new { @class = "form-control" })
+                    </div>
+                    <div class="col-2">
+                        @Html.ValidationMessageFor(x => x.Age, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    @Html.LabelFor(x => x.PictureFile, new { @class = "col-form-label col-3" })
+                    <div class="col-7">
+                        @Html.TextBoxFor(x => x.PictureFile, new { @class = "form-control", type = "file" })
+                    </div>
+                    <div class="col-2">
+                        @Html.ValidationMessageFor(x => x.PictureFile, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    @Html.LabelFor(x => x.IsCritical, new { @class = "col-form-label col-3" })
+                    <div class="col-7">
+                        <div class="form-check">
+                            @Html.CheckBoxFor(x => x.IsCritical)
+                        </div>
+                    </div>
+                    <div class="col-2">
+                        @Html.ValidationMessageFor(x => x.IsCritical, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6">
+
+                <h3 class="display-4 text-primary fw-bold">Tests</h3>
+                <div class="d-flex justify-content-end mb-3">
+                    <a href="#" id="btnPlus" class="btn btn-primary"><i class="fa fa-plus-circle"></i> Add Test</a>
+                </div>
+                <div id="container">
+                    @Html.Action("AddNewTest", "Patients")
+                </div>
+            </div>
+        </div>
+
+
+        <div class="d-flex justify-content-end mt-4">
+            <button type="submit" class="btn btn-success btn-lg px-2 me-2 shadow-sm">
+                <i class="fa fa-save me-sm-1"></i> Save Data
+            </button>
+            <a href="@Url.Action("Index","Patients")" class="btn btn-secondary btn-lg px-2 shadow-sm">
+                <i class="fa fa-arrow-circle-left me-1"></i> Back to list
+            </a>
+        </div>
+
+        <div id="msg" class="mt-3"> </div>
+    }
+</div>
+
+
+
+
+@section scripts {
+    <script src="~/Scripts/jquery.unobtrusive-ajax.min.js"></script>
+    <script>
+        $(function () {
+            $("#patientForm").submit(function (e) {
+                e.preventDefault();
+
+                var form = this;
+                var data = new FormData(form);
+
+                $.ajax({
+                    url: form.action,
+                    type: "POST",
+                    data: data,
+                    processData: false,
+                    contentType: false,
+                    success: function (response) {
+                        if (response.redirectToUrl) {
+                            window.location.href = response.redirectToUrl;
+                        } else {
+                            alert("Data Save Successfully");
+                        }
+                    },
+                    error: function () {
+                        alert("servr error");
+                    }
+                });
+            });
+        });
+
+    </script>
+}
+
+
+
+

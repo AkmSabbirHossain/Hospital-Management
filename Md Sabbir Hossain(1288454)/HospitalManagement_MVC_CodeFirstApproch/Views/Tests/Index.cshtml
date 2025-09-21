@@ -1,0 +1,36 @@
+﻿@model IEnumerable<HospitalManagement_MVC_CodeFirstApproch.Models.Test>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Add Test", "Create", null, new { @class = "btn btn-success mb-3" })
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.TestName)</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.TestName)</td>
+                <td>
+                    @Html.ActionLink("Edit", "Edit", new { id = item.TestId }, new { @class = "btn btn-warning btn-sm fw-bold" }) |
+                    @Html.ActionLink("Details", "Details", new { id = item.TestId }, new { @class = "btn btn-info btn-sm fw-bold" }) |
+                    @Html.ActionLink("Delete", "Delete", new { id = item.TestId }, new { @class = "btn btn-danger btn-sm fw-bold", })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+@*onclick = "return confirm('Are you sure you want to delete this test?');" })*@
+
+

@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|d:\\h\\md sabbir hossain(1288454)\\md sabbir hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\views\\patients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\views\\patients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\views\\account\\_externalloginslistpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\views\\account\\_externalloginslistpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\controllers\\testscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\controllers\\testscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\models\\manageviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\models\\manageviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\hospitalmanagement_mvc_codefirstapproch\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BFE91A9-C66C-428F-92D0-5D24AA550C0C}|HospitalManagement_MVC_CodeFirstApproch\\HospitalManagement_MVC_CodeFirstApproch.csproj|solutionrelative:hospitalmanagement_mvc_codefirstapproch\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Edit.cshtml",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Edit.cshtml",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:52:58.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestsController.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\TestsController.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\TestsController.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\TestsController.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\TestsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T19:30:21.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManageController.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\ManageController.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\ManageController.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\ManageController.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\ManageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T19:00:31.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Web.config",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Web.config",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Web.config",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Web.config",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwB8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-17T18:49:27.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\PatientsController.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAHAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:50:15.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAEBVwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T20:20:04.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Index.cshtml",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Index.cshtml",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Index.cshtml",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Patients\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T18:57:45.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ExternalLoginsListPartial.cshtml",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\_ExternalLoginsListPartial.cshtml",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\_ExternalLoginsListPartial.cshtml",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\_ExternalLoginsListPartial.cshtml",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\_ExternalLoginsListPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T20:26:15.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T20:20:45.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:58:54.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAJB6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T18:58:59.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:50:06.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Models\\AccountViewModels.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:49:57.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ManageViewModels.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Models\\ManageViewModels.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Models\\ManageViewModels.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Models\\ManageViewModels.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Models\\ManageViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:49:55.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IdentityModels.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Models\\IdentityModels.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Models\\IdentityModels.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Models\\IdentityModels.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Models\\IdentityModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:49:53.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "HospitalManagement_MVC_CodeFirstApproch\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\H\\Md Sabbir Hossain(1288454)\\Md Sabbir Hossain(1288454)\\HospitalManagement_MVC_CodeFirstApproch\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "HospitalManagement_MVC_CodeFirstApproch\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:29:43.261Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
